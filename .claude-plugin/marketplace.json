@@ -1,0 +1,14 @@
+{
+  "name": "skills-familia",
+  "owner": {
+    "name": "Familia"
+  },
+  "description": "Skills de la familia",
+  "plugins": [
+    {
+      "name": "lista-del-super",
+      "source": "./plugins/lista-del-super",
+      "description": "Compara fotos de la heladera y la alacena con una lista básica y dice qué falta comprar."
+    }
+  ]
+}

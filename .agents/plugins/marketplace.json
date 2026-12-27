@@ -1,0 +1,17 @@
+{
+  "name": "skills-familia",
+  "plugins": [
+    {
+      "name": "lista-del-super",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lista-del-super"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

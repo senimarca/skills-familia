@@ -1,0 +1,6 @@
+{
+  "name": "lista-del-super",
+  "version": "1.0.0",
+  "description": "Compara fotos de la heladera y la alacena con una lista básica y dice qué falta comprar.",
+  "skills": "./skills/"
+}
